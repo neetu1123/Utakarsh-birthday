@@ -1,8 +1,20 @@
 <template>
   
     <div class="birthday-cake-surprise">
-        <!-- Background decoration image -->
+        <!-- Background decoration image with parallax effect -->
         <div class="celebration-background"></div>
+        
+        <!-- Decorative image frame -->
+        <div class="decoration-frame top-left"></div>
+        <div class="decoration-frame top-right"></div>
+        <div class="decoration-frame bottom-left"></div>
+        <div class="decoration-frame bottom-right"></div>
+        
+        <!-- Birthday greeting banner -->
+        <div class="birthday-banner">
+            <img src="/images/birthday-decoration.jpg" alt="Birthday decorations" class="banner-img" />
+            <div class="banner-text">Happy Birthday Rohan!</div>
+        </div>
         
         <div class="cake-container">
             <!-- Enhanced cake with image elements -->
@@ -14,7 +26,9 @@
                     <!-- Cake topper image -->
                     <div class="cake-topper"></div>
                 </div>
-                <div class="cake-middle"></div>
+                <div class="cake-middle">
+                    <div class="cake-name">Rohan</div>
+                </div>
                 <div class="cake-bottom"></div>
 
                 <div v-for="n in 5" :key="`candle-${n}`" :class="`candle candle-${n}`">
@@ -70,6 +84,19 @@ function blowCandles() {
         cake.offsetHeight; // Trigger reflow
         cake.style.animation = 'cake-blow 1s ease-out forwards';
     }
+    
+    // Enhance decoration frames with animation
+    const frames = document.querySelectorAll('.decoration-frame');
+    frames.forEach(frame => {
+        frame.style.filter = 'saturate(2) brightness(1.5)';
+        frame.style.boxShadow = '0 0 20px rgba(255, 255, 255, 0.6)';
+        
+        // Return to normal after animation
+        setTimeout(() => {
+            frame.style.filter = 'saturate(1.5) brightness(1.2)';
+            frame.style.boxShadow = '0 0 15px rgba(255, 255, 255, 0.3)';
+        }, 2000);
+    });
     
     // Play blowing sound
     try {
@@ -161,7 +188,7 @@ function finishCelebration() {
     overflow: hidden;
 }
 
-/* Background decoration image */
+/* Background decoration image with enhanced effects */
 .celebration-background {
     position: absolute;
     top: 0;
@@ -170,10 +197,22 @@ function finishCelebration() {
     height: 100%;
     background: url('/images/birthday-decoration.jpg') center center;
     background-size: cover;
-    opacity: 0.15;
+    opacity: 0.25;
     z-index: -1;
-    filter: blur(5px);
+    filter: blur(3px) brightness(1.1);
     transform: scale(1.1);
+    animation: background-pulse 10s infinite alternate;
+}
+
+@keyframes background-pulse {
+    0% {
+        filter: blur(3px) brightness(1.1);
+        transform: scale(1.1);
+    }
+    100% {
+        filter: blur(4px) brightness(1.2);
+        transform: scale(1.15);
+    }
 }
 
 @keyframes zoomIn {
@@ -186,6 +225,97 @@ function finishCelebration() {
         opacity: 1;
         transform: scale(1);
     }
+}
+
+/* Decorative frames using the birthday-decoration.jpg image */
+.decoration-frame {
+    position: absolute;
+    width: 100px;
+    height: 100px;
+    background: url('/images/birthday-decoration.jpg') center center;
+    background-size: 400%;
+    z-index: -1;
+    border-radius: 10px;
+    opacity: 0.7;
+    filter: saturate(1.5) brightness(1.2);
+    box-shadow: 0 0 15px rgba(255, 255, 255, 0.3);
+}
+
+.top-left {
+    top: 20px;
+    left: 20px;
+    background-position: top left;
+    transform: rotate(-5deg);
+    animation: float-frame 6s ease-in-out infinite;
+}
+
+.top-right {
+    top: 20px;
+    right: 20px;
+    background-position: top right;
+    transform: rotate(5deg);
+    animation: float-frame 6s ease-in-out infinite 1.5s;
+}
+
+.bottom-left {
+    bottom: 20px;
+    left: 20px;
+    background-position: bottom left;
+    transform: rotate(5deg);
+    animation: float-frame 6s ease-in-out infinite 3s;
+}
+
+.bottom-right {
+    bottom: 20px;
+    right: 20px;
+    background-position: bottom right;
+    transform: rotate(-5deg);
+    animation: float-frame 6s ease-in-out infinite 4.5s;
+}
+
+@keyframes float-frame {
+    0%, 100% {
+        transform: translateY(0) rotate(-5deg);
+    }
+    50% {
+        transform: translateY(-10px) rotate(5deg);
+    }
+}
+
+/* Birthday banner using the image */
+.birthday-banner {
+    position: relative;
+    width: 280px;
+    height: 60px;
+    margin-bottom: 20px;
+    overflow: hidden;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+    transform: rotate(-2deg);
+}
+
+.banner-img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    filter: brightness(0.7) blur(1px);
+}
+
+.banner-text {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 1.8rem;
+    font-weight: bold;
+    text-shadow: 0 2px 5px rgba(0, 0, 0, 0.5);
+    background: rgba(0, 0, 0, 0.2);
+    font-family: 'Dancing Script', cursive;
 }
 
 .cake-container {
@@ -339,13 +469,19 @@ function finishCelebration() {
     left: 0;
     right: 0;
     height: 20px;
-    background: repeating-linear-gradient(
-        -45deg,
-        rgba(255, 255, 255, 0.15),
-        rgba(255, 255, 255, 0.15) 8px,
-        transparent 8px,
-        transparent 16px
-    );
+    background: 
+        repeating-linear-gradient(
+            -45deg,
+            rgba(255, 255, 255, 0.15),
+            rgba(255, 255, 255, 0.15) 8px,
+            transparent 8px,
+            transparent 16px
+        ),
+        url('/images/birthday-decoration.jpg') center top;
+    background-size: auto, 800%;
+    background-blend-mode: overlay;
+    opacity: 0.3;
+    border-radius: 15px 15px 0 0;
 }
 
 .cake-topper {
@@ -686,5 +822,24 @@ function finishCelebration() {
 
 .animate-fadeInUp {
     animation: fadeInUp 1s ease forwards;
+}
+
+/* Animation for blowing candles */
+@keyframes cake-blow {
+    0% {
+        transform: scale(1) translateY(0);
+    }
+    25% {
+        transform: scale(1.02) translateY(-5px);
+    }
+    50% {
+        transform: scale(0.98) translateY(2px);
+    }
+    75% {
+        transform: scale(1.01) translateY(-2px);
+    }
+    100% {
+        transform: scale(1) translateY(0);
+    }
 }
 </style>

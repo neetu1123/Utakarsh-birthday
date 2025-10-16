@@ -129,7 +129,7 @@
                                 <div class="avatar placeholder animate-pulse-slow">
                                     <div
                                         class="bg-primary text-primary-content rounded-full w-24 ring ring-primary ring-offset-base-100 ring-offset-2">
-                                        <span class="text-3xl">RC</span>
+                                        <img src="/images.png" alt="">
                                     </div>
                                 </div>
                                 <h3 class="text-xl font-bold mt-4 font-cursive">Rohan Chaurasia</h3>
@@ -375,25 +375,21 @@
             </div>
 
             <div class="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-8">
+                <!-- First card with Dubu Bubbu character image -->
                 <div
                     class="card bg-base-200 shadow-2xl image-full hover-scale transition-all duration-500 h-80 overflow-hidden group">
                     <figure>
-                        <div
-                            class="bg-gradient-to-br from-primary/50 to-secondary/50 w-full h-full flex items-center justify-center">
-                            <svg xmlns="http://www.w3.org/2000/svg" class="h-20 w-20 text-white/50" fill="none"
-                                viewBox="0 0 24 24" stroke="currentColor">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
-                            </svg>
-                        </div>
+                        <!-- Use the first image as the background -->
+                        <img src="/images.png" alt="Dubu Bubbu Character" class="w-full h-full object-cover" />
                     </figure>
                     <div class="card-body flex flex-col justify-end">
                         <div
                             class="transform translate-y-10 group-hover:translate-y-0 transition-transform duration-500">
-                            <h2 class="card-title text-2xl font-cursive">Great Times</h2>
-                          
+                            <h2 class="card-title text-2xl font-cursive">Dubu Bubbu</h2>
+                            <p class="text-lg">Rohan's favorite cute character!</p>
                             <div class="card-actions justify-start mt-3">
                                 <button
+                                    @click="viewImageDetails('/images.png', 'Dubu Bubbu', 'Rohan\'s favorite cute character!')"
                                     class="btn btn-primary btn-sm opacity-0 group-hover:opacity-100 transition-opacity duration-500">
                                     <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-1" fill="none"
                                         viewBox="0 0 24 24" stroke="currentColor">
@@ -405,29 +401,26 @@
                                     View
                                 </button>
                             </div>
-                            <div class="absolute top-4 right-4 badge badge-primary animate-pulse-slow">New</div>
+                            <div class="absolute top-4 right-4 badge badge-primary animate-pulse-slow">Favorite</div>
                         </div>
                     </div>
                 </div>
 
+                <!-- Second card with another Dubu Bubbu image -->
                 <div
                     class="card bg-base-200 shadow-2xl image-full hover-scale transition-all duration-500 h-80 overflow-hidden group">
                     <figure>
-                        <div
-                            class="bg-gradient-to-br from-secondary/50 to-accent/50 w-full h-full flex items-center justify-center">
-                            <svg xmlns="http://www.w3.org/2000/svg" class="h-20 w-20 text-white/50" fill="none"
-                                viewBox="0 0 24 24" stroke="currentColor">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M17 16l4-4m0 0l-4-4m4 4H7m6 4v1a3 3 0 01-3 3H6a3 3 0 01-3-3V7a3 3 0 013-3h4a3 3 0 013 3v1" />
-                            </svg>
-                        </div>
+                        <!-- Use the second image as the background -->
+                        <img src="/images (1).jpeg" alt="Dubu Bubbu Adventures" class="w-full h-full object-cover" />
                     </figure>
                     <div class="card-body flex flex-col justify-end">
                         <div
                             class="transform translate-y-10 group-hover:translate-y-0 transition-transform duration-500">
                             <h2 class="card-title text-2xl font-cursive">Adventures</h2>
+                            <p class="text-lg">Dubu Bubbu's exciting journey!</p>
                             <div class="card-actions justify-start mt-3">
                                 <button
+                                    @click="exploreAdventures('/images (1).jpeg', 'Adventures', 'Dubu Bubbu\'s exciting journey!')"
                                     class="btn btn-secondary btn-sm opacity-0 group-hover:opacity-100 transition-opacity duration-500">
                                     <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-1" fill="none"
                                         viewBox="0 0 24 24" stroke="currentColor">
@@ -444,24 +437,21 @@
                     </div>
                 </div>
 
+                <!-- Third card with third Dubu Bubbu image -->
                 <div
                     class="card bg-base-200 shadow-2xl image-full hover-scale transition-all duration-500 h-80 overflow-hidden group">
                     <figure>
-                        <div
-                            class="bg-gradient-to-br from-accent/50 to-primary/50 w-full h-full flex items-center justify-center">
-                            <svg xmlns="http://www.w3.org/2000/svg" class="h-20 w-20 text-white/50" fill="none"
-                                viewBox="0 0 24 24" stroke="currentColor">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                    d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
-                            </svg>
-                        </div>
+                        <!-- Use the third image as the background -->
+                        <img src="/images (2).jpeg" alt="Dubu Bubbu Celebration" class="w-full h-full object-cover" />
                     </figure>
                     <div class="card-body flex flex-col justify-end">
                         <div
                             class="transform translate-y-10 group-hover:translate-y-0 transition-transform duration-500">
                             <h2 class="card-title text-2xl font-cursive">Celebrations</h2>
+                            <p class="text-lg">Dubu Bubbu celebrates with Rohan!</p>
                             <div class="card-actions justify-start mt-3">
                                 <button
+                                    @click="celebrateWithDubuBubbu('/images (2).jpeg', 'Celebrations', 'Dubu Bubbu celebrates with Rohan!')"
                                     class="btn btn-accent btn-sm opacity-0 group-hover:opacity-100 transition-opacity duration-500">
                                     <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-1" fill="none"
                                         viewBox="0 0 24 24" stroke="currentColor">
@@ -478,6 +468,69 @@
                     </div>
                 </div>
             </div>
+            
+            <!-- Additional row for the fourth image -->
+            <div class="mt-8">
+                <div
+                    class="card bg-base-200 shadow-2xl image-full hover-scale transition-all duration-500 h-96 max-w-3xl mx-auto overflow-hidden group">
+                    <figure>
+                        <!-- Use the fourth image as the background -->
+                        <img src="/images.jpeg" alt="Dubu Bubbu Special" class="w-full h-full object-cover" />
+                    </figure>
+                    <div class="card-body flex flex-col justify-end">
+                        <div
+                            class="transform translate-y-10 group-hover:translate-y-0 transition-transform duration-500">
+                            <h2 class="card-title text-3xl font-cursive">Dubu Bubbu Special</h2>
+                            <p class="text-xl">Rohan's adorable character friend is always there for celebrations!</p>
+                            <div class="card-actions justify-start mt-3">
+                                <button
+                                    @click="showFullGallery"
+                                    class="btn btn-primary btn-sm opacity-0 group-hover:opacity-100 transition-opacity duration-500">
+                                    <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-1" fill="none"
+                                        viewBox="0 0 24 24" stroke="currentColor">
+                                        <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                            d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                                    </svg>
+                                    View Full Gallery
+                                </button>
+                            </div>
+                            <div class="absolute top-4 right-4 badge badge-primary badge-lg animate-pulse-slow">Featured</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Modal Component -->
+            <Transition name="modal-fade">
+                <div v-if="showingModal" class="modal-overlay" @click.self="closeModal">
+                    <div class="modal-container" :class="{ 'gallery-modal': isGalleryView }">
+                        <button class="modal-close" @click="closeModal">×</button>
+                        
+                        <!-- Single Image View -->
+                        <div v-if="!isGalleryView" class="modal-content">
+                            <img :src="modalImage" alt="Dubu Bubbu" class="modal-image">
+                            <div class="modal-info">
+                                <h3>{{ modalTitle }}</h3>
+                                <p>{{ modalDescription }}</p>
+                            </div>
+                        </div>
+                        
+                        <!-- Gallery View -->
+                        <div v-else class="gallery-view">
+                            <h2>Dubu Bubbu Gallery</h2>
+                            <div class="gallery-grid">
+                                <div v-for="(image, index) in galleryImages" :key="index" class="gallery-item"
+                                    @click="viewImageDetails(image.src, image.title, image.description)">
+                                    <img :src="image.src" :alt="image.title">
+                                    <div class="gallery-item-info">
+                                        <h4>{{ image.title }}</h4>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </Transition>
         </div>
     </section>
 
@@ -878,6 +931,136 @@ function addNewWish() {
     // In a real app, this would open a form to add a new wish
     // For this demo, we'll just show an alert
     alert('In a complete app, this would open a form to add your personal wish for Rohan!');
+}
+
+// Gallery interaction functions
+const showingModal = ref(false);
+const modalImage = ref('');
+const modalTitle = ref('');
+const modalDescription = ref('');
+const isGalleryView = ref(false);
+const galleryImages = ref([
+    { src: '/images.png', title: 'Dubu Bubbu', description: 'Rohan\'s favorite cute character!' },
+    { src: '/images (1).jpeg', title: 'Adventures', description: 'Dubu Bubbu\'s exciting journey!' },
+    { src: '/images (2).jpeg', title: 'Celebrations', description: 'Dubu Bubbu celebrates with Rohan!' },
+    { src: '/images.jpeg', title: 'Dubu Bubbu Special', description: 'Rohan\'s adorable character friend is always there for celebrations!' }
+]);
+
+function viewImageDetails(imageSrc, title, description) {
+    modalImage.value = imageSrc;
+    modalTitle.value = title;
+    modalDescription.value = description;
+    showingModal.value = true;
+    isGalleryView.value = false;
+    
+    // Play a gentle sound effect
+    playSound('https://assets.mixkit.co/sfx/preview/mixkit-software-interface-start-2574.mp3', 0.3);
+    
+    // Trigger small animation
+    const smallConfetti = {
+        particleCount: 15,
+        spread: 50,
+        origin: { y: 0.6 },
+        colors: ['#2ecc71', '#3498db'],
+        gravity: 0.5,
+        scalar: 0.8
+    };
+    
+    try {
+        if (window.confetti) window.confetti(smallConfetti);
+    } catch (e) {
+        console.log('Confetti effect failed', e);
+    }
+}
+
+function exploreAdventures(imageSrc, title, description) {
+    modalImage.value = imageSrc;
+    modalTitle.value = title;
+    modalDescription.value = description;
+    showingModal.value = true;
+    isGalleryView.value = false;
+    
+    // Play adventure sound
+    playSound('https://assets.mixkit.co/sfx/preview/mixkit-unlock-game-notification-253.mp3', 0.3);
+    
+    // Add exploratory animation effect
+    setTimeout(() => {
+        const exploreEffect = {
+            particleCount: 25,
+            angle: 90,
+            spread: 45,
+            startVelocity: 20,
+            decay: 0.94,
+            gravity: 0.5,
+            origin: { x: 0.5, y: 0.75 },
+            colors: ['#27ae60', '#3498db', '#9b59b6'],
+            shapes: ['circle', 'square'],
+            scalar: 0.8
+        };
+        
+        try {
+            if (window.confetti) window.confetti(exploreEffect);
+        } catch (e) {
+            console.log('Explore effect failed', e);
+        }
+    }, 300);
+}
+
+function celebrateWithDubuBubbu(imageSrc, title, description) {
+    modalImage.value = imageSrc;
+    modalTitle.value = title;
+    modalDescription.value = description;
+    showingModal.value = true;
+    isGalleryView.value = false;
+    
+    // Play celebration sound
+    playSound('https://assets.mixkit.co/sfx/preview/mixkit-winning-chimes-2015.mp3', 0.3);
+    
+    // Create a celebration effect
+    setTimeout(() => {
+        const celebrateEffect = {
+            particleCount: 80,
+            spread: 100,
+            origin: { y: 0.6 },
+            colors: ['#f39c12', '#e74c3c', '#9b59b6', '#3498db'],
+            shapes: ['circle', 'square', 'star'],
+            gravity: 0.7,
+            scalar: 1.2
+        };
+        
+        try {
+            if (window.confetti) window.confetti(celebrateEffect);
+        } catch (e) {
+            console.log('Celebration effect failed', e);
+        }
+    }, 200);
+}
+
+function showFullGallery() {
+    isGalleryView.value = true;
+    showingModal.value = true;
+    
+    // Play gallery sound
+    playSound('https://assets.mixkit.co/sfx/preview/mixkit-software-interface-back-2575.mp3', 0.3);
+}
+
+function closeModal() {
+    showingModal.value = false;
+    // Add a small delay before resetting other values
+    setTimeout(() => {
+        isGalleryView.value = false;
+    }, 300);
+}
+
+// Play a sound effect
+function playSound(url, volume = 0.5) {
+    try {
+        const audio = new Audio(url);
+        audio.volume = volume;
+        audio.play();
+    } catch (e) {
+        console.log('Sound effect failed to play:', e);
+    }
 }
 
 // Theme cycling for automatic theme rotation

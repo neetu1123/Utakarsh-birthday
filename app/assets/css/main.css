@@ -3,6 +3,9 @@
 
 @import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;500;700&family=Great+Vibes&display=swap');
 
+/* Import modal styles */
+@import './modal.css';
+
 /* Theme variables with RGB values for easier opacity control */
 :root {
   /* Nature theme */
