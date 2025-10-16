@@ -1,0 +1,354 @@
+@import "tailwindcss";
+@plugin "daisyui";
+
+@import url('https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&family=Poppins:wght@300;400;500;700&family=Great+Vibes&display=swap');
+
+/* Theme variables with RGB values for easier opacity control */
+:root {
+  /* Nature theme */
+  --primary-color-nature: 46, 204, 113;
+  --secondary-color-nature: 39, 174, 96;
+  --accent-color-nature: 241, 196, 15;
+  
+  /* Romantic theme */
+  --primary-color-romantic: 232, 67, 147;
+  --secondary-color-romantic: 253, 121, 168;
+  --accent-color-romantic: 255, 107, 129;
+  
+  /* Memory theme */
+  --primary-color-memory: 52, 152, 219;
+  --secondary-color-memory: 41, 128, 185;
+  --accent-color-memory: 116, 185, 255;
+  
+  /* Celebration theme */
+  --primary-color-celebration: 243, 156, 18;
+  --secondary-color-celebration: 241, 196, 15;
+  --accent-color-celebration: 255, 190, 118;
+  
+  /* Default to nature theme */
+  --primary-rgb: var(--primary-color-nature);
+  --secondary-rgb: var(--secondary-color-nature);
+  --accent-rgb: var(--accent-color-nature);
+}
+
+/* Theme specific body classes */
+body.theme-nature {
+  --primary-rgb: var(--primary-color-nature);
+  --secondary-rgb: var(--secondary-color-nature);
+  --accent-rgb: var(--accent-color-nature);
+}
+
+body.theme-romantic {
+  --primary-rgb: var(--primary-color-romantic);
+  --secondary-rgb: var(--secondary-color-romantic);
+  --accent-rgb: var(--accent-color-romantic);
+}
+
+body.theme-memory {
+  --primary-rgb: var(--primary-color-memory);
+  --secondary-rgb: var(--secondary-color-memory);
+  --accent-rgb: var(--accent-color-memory);
+}
+
+body.theme-celebration {
+  --primary-rgb: var(--primary-color-celebration);
+  --secondary-rgb: var(--secondary-color-celebration);
+  --accent-rgb: var(--accent-color-celebration);
+}
+
+/* Theme transition animation */
+.theme-transition {
+  transition: background-color 1s ease, color 1s ease, border-color 1s ease !important;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  scroll-behavior: smooth;
+}
+
+.font-cursive {
+  font-family: 'Dancing Script', cursive;
+}
+
+/* Animation styles */
+.animate-float {
+  animation: float 6s ease-in-out infinite;
+}
+
+.animate-pulse-slow {
+  animation: pulse 4s cubic-bezier(0.4, 0, 0.6, 1) infinite;
+}
+
+.animate-sparkle {
+  animation: sparkle 2s linear infinite;
+}
+
+.animate-rotate {
+  animation: rotate 8s linear infinite;
+}
+
+.animate-bounce-slow {
+  animation: bounce 2s ease-in-out infinite;
+}
+
+.animate-fade-in {
+  animation: fadeIn 1s ease-in-out;
+}
+
+.animate-slide-up {
+  animation: slideUp 0.8s ease-in-out;
+}
+
+.animate-slide-right {
+  animation: slideRight 0.8s ease-in-out;
+}
+
+.animate-zoom-in {
+  animation: zoomIn 0.8s ease-in-out;
+}
+
+/* Animation keyframes */
+@keyframes float {
+  0%, 100% {
+    transform: translateY(0px);
+  }
+  50% {
+    transform: translateY(-20px);
+  }
+}
+
+@keyframes pulse {
+  0%, 100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.8;
+    transform: scale(1.05);
+  }
+}
+
+@keyframes sparkle {
+  0%, 100% {
+    opacity: 1;
+    filter: brightness(1);
+  }
+  50% {
+    opacity: 0.8;
+    filter: brightness(1.3);
+  }
+}
+
+@keyframes rotate {
+  0% {
+    transform: rotate(0deg);
+  }
+  100% {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes bounce {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-15px);
+  }
+}
+
+@keyframes fadeIn {
+  0% {
+    opacity: 0;
+  }
+  100% {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  0% {
+    opacity: 0;
+    transform: translateY(50px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes slideRight {
+  0% {
+    opacity: 0;
+    transform: translateX(-50px);
+  }
+  100% {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+@keyframes zoomIn {
+  0% {
+    opacity: 0;
+    transform: scale(0.8);
+  }
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+/* Theme-specific gradients with enhanced visual effects */
+.nature-gradient {
+  background: linear-gradient(135deg, rgb(var(--primary-color-nature)) 0%, rgb(var(--secondary-color-nature)) 100%);
+  background-size: 200% 200%;
+  animation: gradient-shift 15s ease infinite;
+}
+
+.romantic-gradient {
+  background: linear-gradient(135deg, rgb(var(--primary-color-romantic)) 0%, rgb(var(--secondary-color-romantic)) 100%);
+  background-size: 200% 200%;
+  animation: gradient-shift 15s ease infinite;
+}
+
+/* Memory and Celebration theme gradients */
+[data-theme="memoryTheme"] .nature-gradient,
+[data-theme="memoryTheme"] .romantic-gradient {
+  background: linear-gradient(135deg, rgb(var(--primary-color-memory)) 0%, rgb(var(--secondary-color-memory)) 100%);
+  background-size: 200% 200%;
+  animation: gradient-shift 15s ease infinite;
+}
+
+[data-theme="celebrationTheme"] .nature-gradient,
+[data-theme="celebrationTheme"] .romantic-gradient {
+  background: linear-gradient(135deg, rgb(var(--primary-color-celebration)) 0%, rgb(var(--secondary-color-celebration)) 100%);
+  background-size: 200% 200%;
+  animation: gradient-shift 15s ease infinite;
+}
+
+@keyframes gradient-shift {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.glass-card {
+  background: rgba(255, 255, 255, 0.15);
+  backdrop-filter: blur(10px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.1);
+}
+
+.border-animated {
+  position: relative;
+}
+
+.border-animated:after {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  border: 2px solid transparent;
+  background: linear-gradient(45deg, 
+    rgb(var(--primary-rgb)), 
+    rgb(var(--secondary-rgb)), 
+    rgb(var(--accent-rgb)), 
+    rgb(var(--primary-rgb))
+  ) border-box;
+  -webkit-mask: 
+    linear-gradient(#fff 0 0) padding-box, 
+    linear-gradient(#fff 0 0);
+  mask: 
+    linear-gradient(#fff 0 0) padding-box, 
+    linear-gradient(#fff 0 0);
+  -webkit-mask-composite: destination-out;
+  mask-composite: exclude;
+  border-radius: inherit;
+  animation: borderAnimate 3s linear infinite;
+  background-size: 300% 100%;
+}
+
+@keyframes borderAnimate {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+/* Enhanced transitions */
+.transition-all {
+  transition: all 0.5s ease-in-out;
+}
+
+.hover-scale {
+  transition: transform 0.3s ease;
+}
+
+.hover-scale:hover {
+  transform: scale(1.05);
+}
+
+/* Cursor sparkle effect */
+.cursor-sparkle {
+  pointer-events: none;
+  position: fixed;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background-color: rgba(var(--primary-rgb), 0.7);
+  box-shadow: 0 0 8px 2px rgba(var(--primary-rgb), 0.3);
+  mix-blend-mode: screen;
+  z-index: 10000;
+  opacity: 1;
+  transform: scale(0.1);
+  animation: sparkleEffect 1s ease-out forwards;
+}
+
+@keyframes sparkleEffect {
+  0% {
+    transform: scale(0.1);
+    opacity: 1;
+  }
+  60% {
+    opacity: 0.8;
+  }
+  100% {
+    transform: scale(1.5);
+    opacity: 0;
+  }
+}
+
+.hover-glow:hover {
+  box-shadow: 0 0 15px rgba(46, 204, 113, 0.5);
+}
+
+.hover-glow-romantic:hover {
+  box-shadow: 0 0 15px rgba(232, 67, 147, 0.5);
+}
+
+.scroll-reveal {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.8s ease-in-out;
+}
+
+.scroll-reveal.active {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+  
