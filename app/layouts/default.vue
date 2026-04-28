@@ -15,7 +15,7 @@
                     <div class="front pocket"></div>
                     <div class="letter" @click="openLetter">
                         <div class="words" v-if="letterOpen">
-                            <h2 class="fancy-title text-4xl mb-4 text-glow">Happy Birthday Utakarsh!</h2>
+                            <h2 class="fancy-title text-4xl mb-4 text-glow">Happy Birthday utakarsh ji!</h2>
                             <p class="my-2">Today is your special day!</p>
                             <p class="my-2">May all your wishes come true and this year bring you nothing but joy and
                                 happiness.</p>
@@ -65,22 +65,22 @@ provide('currentTheme', currentTheme); // Make theme available to all components
 
 // Initialize theme manager once component is mounted
 onMounted(() => {
-  // Check for saved theme in localStorage
-  const savedTheme = localStorage.getItem('preferredTheme');
-  if (savedTheme) {
-    currentTheme.value = savedTheme;
-  }
-  
-  // Initialize theme manager
-  ThemeManager.init();
-  
-  // Listen for theme changes from the component
-  watch(currentTheme, (newTheme) => {
-    // Dispatch event for theme manager to handle
-    document.dispatchEvent(new CustomEvent('theme-changed', {
-      detail: { theme: newTheme }
-    }));
-  });
+    // Check for saved theme in localStorage
+    const savedTheme = localStorage.getItem('preferredTheme');
+    if (savedTheme) {
+        currentTheme.value = savedTheme;
+    }
+
+    // Initialize theme manager
+    ThemeManager.init();
+
+    // Listen for theme changes from the component
+    watch(currentTheme, (newTheme) => {
+        // Dispatch event for theme manager to handle
+        document.dispatchEvent(new CustomEvent('theme-changed', {
+            detail: { theme: newTheme }
+        }));
+    });
 });
 
 // Surprise letter feature

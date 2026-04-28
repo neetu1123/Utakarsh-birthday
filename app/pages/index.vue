@@ -2,7 +2,7 @@
     <div>
         <Home />
 
-        
+
     </div>
 
     <!-- Background Elements -->
@@ -23,7 +23,7 @@
     </div>
 
 
-    <!-- About Utakarsh Section -->
+    <!-- About utakarsh ji Section -->
     <section id="about" class="py-20 px-4 scroll-reveal relative">
         <!-- Background decorative elements -->
         <div class="absolute inset-0 overflow-hidden opacity-10 pointer-events-none">
@@ -48,7 +48,7 @@
             <div class="text-center mb-16 animate-fade-in">
                 <h2 class="text-5xl font-bold text-center font-cursive">
                     <span class="inline-block animate-bounce-slow">About</span>
-                    <span class="inline-block ml-2">Utakarsh</span>
+                    <span class="inline-block ml-2">utakarsh ji</span>
                 </h2>
                 <div class="w-24 h-1 bg-primary mx-auto mt-4 rounded"></div>
             </div>
@@ -66,12 +66,14 @@
                         </h3>
                         <div class="space-y-5 animate-slide-up">
                             <div class="glass-card p-4 rounded-lg">
-                                <p class="italic text-lg">"A love who is always there when needed, Utakarsh's presence
+                                <p class="italic text-lg">"A love who is always there when needed, utakarsh ji's
+                                    presence
                                     brings joy and
                                     peace to everyone around him."</p>
                             </div>
 
-                            <p class="text-lg">Utakarsh is not just a love; he's a blessing in my life. He's known for:
+                            <p class="text-lg">utakarsh ji is not just a love; he's a blessing in my life. He's known
+                                for:
                             </p>
 
                             <ul class="space-y-4">
@@ -132,7 +134,7 @@
                                         <img src="/images.png" alt="">
                                     </div>
                                 </div>
-                                <h3 class="text-xl font-bold mt-4 font-cursive">Utakarsh</h3>
+                                <h3 class="text-xl font-bold mt-4 font-cursive">utakarsh ji</h3>
                                 <p class="opacity-80">Best love & Well-Wisher</p>
 
                                 <div class="rating rating-lg mt-4 animate-sparkle">
@@ -221,7 +223,7 @@
                             <h2 class="card-title font-cursive text-2xl mb-3">A Heartfelt Wish</h2>
                             <p class="text-lg">"On this special day, I wish you joy that never fades, dreams that always
                                 come true,
-                                and loveship that lasts a lifetime. Happy Birthday, Utakarsh!"</p>
+                                and loveship that lasts a lifetime. Happy Birthday, utakarsh ji!"</p>
                             <div class="mt-4">
                                 <div class="badge badge-primary">Heartfelt</div>
                                 <div class="badge badge-secondary ml-2">loveship</div>
@@ -232,37 +234,6 @@
                         <a href="#wish4"
                             class="btn btn-circle glass-card hover:bg-primary hover:text-white transition-all">❮</a>
                         <a href="#wish2"
-                            class="btn btn-circle glass-card hover:bg-primary hover:text-white transition-all">❯</a>
-                    </div>
-                </div>
-
-                <div id="wish2" class="carousel-item relative w-full">
-                    <div
-                        class="card w-full max-w-lg bg-base-100 text-neutral mx-auto shadow-2xl hover:shadow-[0_0_30px_rgba(255,255,255,0.3)] transition-all duration-500 glass-card border border-white/20">
-                        <div class="card-body items-center text-center">
-                            <div class="text-primary mb-3">
-                                <svg xmlns="http://www.w3.org/2000/svg" class="h-10 w-10 animate-pulse-slow" fill="none"
-                                    viewBox="0 0 24 24" stroke="currentColor">
-                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
-                                        d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
-                                </svg>
-                            </div>
-                            <h2 class="card-title font-cursive text-2xl mb-3">Like Nature Itself</h2>
-                            <p class="text-lg">"Your favorite color is green, just like the nature that nurtures life.
-                                Your presence
-                                in my life is like that refreshing greenery - bringing peace, growth, and renewal. Happy
-                                Birthday!"
-                            </p>
-                            <div class="mt-4">
-                                <div class="badge badge-primary">Nature</div>
-                                <div class="badge badge-secondary ml-2">Growth</div>
-                            </div>
-                        </div>
-                    </div>
-                    <div class="absolute flex justify-between transform -translate-y-1/2 left-5 right-5 top-1/2">
-                        <a href="#wish1"
-                            class="btn btn-circle glass-card hover:bg-primary hover:text-white transition-all">❮</a>
-                        <a href="#wish3"
                             class="btn btn-circle glass-card hover:bg-primary hover:text-white transition-all">❯</a>
                     </div>
                 </div>
@@ -278,10 +249,12 @@
                                         d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
                                 </svg>
                             </div>
-                            <h2 class="card-title font-cursive text-2xl mb-3">A love Like You</h2>
-                            <p class="text-lg">"जन्मदिन मुबारक हो utakarsh! आप जैसा दोस्त पाकर मैं धन्य हूँ। आपकी मित्रता
-                                मेरे जीवन का
-                                सबसे अनमोल उपहार है।"</p>
+                            <h2 class="card-title font-cursive text-2xl mb-3">A Love Like Ours</h2>
+                            <p class="text-lg">"जन्मदिन मुबारक हो utakarsh ji! तुम्हारा प्यार मेरी जिंदगी का सबसे
+                                खूबसूरत तोहफा है।
+                                तुम्हारे बिना सब अधूरा है,
+                                तुम्हारी मुस्कान में ही मेरी सारी खुशियाँ हैं।
+                                हमेशा यूँ ही साथ रहना, यही दुआ है मेरी।"</p>
                             <div class="mt-4">
                                 <div class="badge badge-primary">Hindi</div>
                                 <div class="badge badge-secondary ml-2">loveship</div>
@@ -386,10 +359,10 @@
                         <div
                             class="transform translate-y-10 group-hover:translate-y-0 transition-transform duration-500">
                             <h2 class="card-title text-2xl font-cursive">Dubu Bubbu</h2>
-                            <p class="text-lg">Utakarsh's favorite cute character!</p>
+                            <p class="text-lg">utakarsh ji's favorite cute character!</p>
                             <div class="card-actions justify-start mt-3">
                                 <button
-                                    @click="viewImageDetails('/images.png', 'Dubu Bubbu', 'Utakarsh\'s favorite cute character!')"
+                                    @click="viewImageDetails('/images.png', 'Dubu Bubbu', 'utakarsh ji\'s favorite cute character!')"
                                     class="btn btn-primary btn-sm opacity-0 group-hover:opacity-100 transition-opacity duration-500">
                                     <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-1" fill="none"
                                         viewBox="0 0 24 24" stroke="currentColor">
@@ -448,10 +421,10 @@
                         <div
                             class="transform translate-y-10 group-hover:translate-y-0 transition-transform duration-500">
                             <h2 class="card-title text-2xl font-cursive">Celebrations</h2>
-                            <p class="text-lg">Dubu Bubbu celebrates with Utakarsh!</p>
+                            <p class="text-lg">Dubu Bubbu celebrates with utakarsh ji!</p>
                             <div class="card-actions justify-start mt-3">
                                 <button
-                                    @click="celebrateWithDubuBubbu('/images (2).jpeg', 'Celebrations', 'Dubu Bubbu celebrates with Utakarsh!')"
+                                    @click="celebrateWithDubuBubbu('/images (2).jpeg', 'Celebrations', 'Dubu Bubbu celebrates with utakarsh ji!')"
                                     class="btn btn-accent btn-sm opacity-0 group-hover:opacity-100 transition-opacity duration-500">
                                     <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-1" fill="none"
                                         viewBox="0 0 24 24" stroke="currentColor">
@@ -468,7 +441,7 @@
                     </div>
                 </div>
             </div>
-            
+
             <!-- Additional row for the fourth image -->
             <div class="mt-8">
                 <div
@@ -481,10 +454,10 @@
                         <div
                             class="transform translate-y-10 group-hover:translate-y-0 transition-transform duration-500">
                             <h2 class="card-title text-3xl font-cursive">Dubu Bubbu Special</h2>
-                            <p class="text-xl">Utakarsh's adorable character love is always there for celebrations!</p>
+                            <p class="text-xl">utakarsh ji's adorable character love is always there for celebrations!
+                            </p>
                             <div class="card-actions justify-start mt-3">
-                                <button
-                                    @click="showFullGallery"
+                                <button @click="showFullGallery"
                                     class="btn btn-primary btn-sm opacity-0 group-hover:opacity-100 transition-opacity duration-500">
                                     <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-1" fill="none"
                                         viewBox="0 0 24 24" stroke="currentColor">
@@ -494,18 +467,19 @@
                                     View Full Gallery
                                 </button>
                             </div>
-                            <div class="absolute top-4 right-4 badge badge-primary badge-lg animate-pulse-slow">Featured</div>
+                            <div class="absolute top-4 right-4 badge badge-primary badge-lg animate-pulse-slow">Featured
+                            </div>
                         </div>
                     </div>
                 </div>
             </div>
-            
+
             <!-- Modal Component -->
             <Transition name="modal-fade">
                 <div v-if="showingModal" class="modal-overlay" @click.self="closeModal">
                     <div class="modal-container" :class="{ 'gallery-modal': isGalleryView }">
                         <button class="modal-close" @click="closeModal">×</button>
-                        
+
                         <!-- Single Image View -->
                         <div v-if="!isGalleryView" class="modal-content">
                             <img :src="modalImage" alt="Dubu Bubbu" class="modal-image">
@@ -514,7 +488,7 @@
                                 <p>{{ modalDescription }}</p>
                             </div>
                         </div>
-                        
+
                         <!-- Gallery View -->
                         <div v-else class="gallery-view">
                             <h2>Dubu Bubbu Gallery</h2>
@@ -606,7 +580,7 @@
                             </div>
                             <div class="collapse-content bg-base-100/10 text-white/90 rounded-b-box">
                                 <div class="py-2 animate-fade-in">
-                                    <p class="font-cursive text-xl">Dear Utakarsh,</p>
+                                    <p class="font-cursive text-xl">Dear utakarsh ji,</p>
                                     <p class="my-3 text-lg">Some loveships are so special that words fall short in
                                         describing them.
                                         You've been a constant support, a voice of reason, and a source of joy in my
@@ -635,19 +609,19 @@
                                     <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                         d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
                                 </svg>
-                                A Hindi Shayari For You
+                                A Romantic Shayari For You
                             </div>
                             <div class="collapse-content bg-base-100/10 text-white/90 rounded-b-box">
                                 <div class="py-2 animate-fade-in">
                                     <div
                                         class="card bg-base-200/50 backdrop-blur-sm shadow-lg text-center p-6 border border-white/10">
-                                        <p class="italic text-xl leading-relaxed">"दोस्ती का ये रिश्ता भी अजीब है
-                                            utakarsh,<br>
-                                            ना कोई शर्त है, ना कोई बंधन।<br>
-                                            बस यूँ ही साथ चलते हैं हम,<br>
-                                            खुशियों में हँसते, गम में रोते।<br>
-                                            जन्मदिन की हार्दिक शुभकामनाएँ दोस्त,<br>
-                                            तुम्हारी हर ख्वाहिश पूरी हो, यही है दुआ मेरी।"</p>
+                                        <p class="italic text-xl leading-relaxed">"मोहब्बत की ये कहानी भी अजीब है
+                                            utakarsh ji,<br>
+                                            हर धड़कन में बस तेरा ही नाम है।<br>
+                                            साथ तेरे हर लम्हा खास है,<br>
+                                            तेरी मुस्कान में ही मेरी सारी खुशियाँ हैं।<br>
+                                            जन्मदिन की ढेर सारी शुभकामनाएँ मेरे प्यार,<br>
+                                            तेरी हर ख्वाहिश पूरी हो, यही है दुआ मेरी।"</p>
                                     </div>
                                     <div class="flex justify-center mt-4">
                                         <div class="badge badge-secondary p-3">हार्दिक शुभकामनाएँ</div>
@@ -930,7 +904,7 @@ function checkScrollReveal() {
 function addNewWish() {
     // In a real app, this would open a form to add a new wish
     // For this demo, we'll just show an alert
-    alert('In a complete app, this would open a form to add your personal wish for Utakarsh!');
+    alert('In a complete app, this would open a form to add your personal wish for utakarsh ji!');
 }
 
 // Gallery interaction functions
@@ -940,10 +914,10 @@ const modalTitle = ref('');
 const modalDescription = ref('');
 const isGalleryView = ref(false);
 const galleryImages = ref([
-    { src: '/images.png', title: 'Dubu Bubbu', description: 'Utakarsh\'s favorite cute character!' },
+    { src: '/images.png', title: 'Dubu Bubbu', description: 'utakarsh ji\'s favorite cute character!' },
     { src: '/images (1).jpeg', title: 'Adventures', description: 'Dubu Bubbu\'s exciting journey!' },
-    { src: '/images (2).jpeg', title: 'Celebrations', description: 'Dubu Bubbu celebrates with Utakarsh!' },
-    { src: '/images.jpeg', title: 'Dubu Bubbu Special', description: 'Utakarsh\'s adorable character love is always there for celebrations!' }
+    { src: '/images (2).jpeg', title: 'Celebrations', description: 'Dubu Bubbu celebrates with utakarsh ji!' },
+    { src: '/images.jpeg', title: 'Dubu Bubbu Special', description: 'utakarsh ji\'s adorable character love is always there for celebrations!' }
 ]);
 
 function viewImageDetails(imageSrc, title, description) {
@@ -952,10 +926,10 @@ function viewImageDetails(imageSrc, title, description) {
     modalDescription.value = description;
     showingModal.value = true;
     isGalleryView.value = false;
-    
+
     // Play a gentle sound effect
     playSound('https://assets.mixkit.co/sfx/preview/mixkit-software-interface-start-2574.mp3', 0.3);
-    
+
     // Trigger small animation
     const smallConfetti = {
         particleCount: 15,
@@ -965,7 +939,7 @@ function viewImageDetails(imageSrc, title, description) {
         gravity: 0.5,
         scalar: 0.8
     };
-    
+
     try {
         if (window.confetti) window.confetti(smallConfetti);
     } catch (e) {
@@ -979,10 +953,10 @@ function exploreAdventures(imageSrc, title, description) {
     modalDescription.value = description;
     showingModal.value = true;
     isGalleryView.value = false;
-    
+
     // Play adventure sound
     playSound('https://assets.mixkit.co/sfx/preview/mixkit-unlock-game-notification-253.mp3', 0.3);
-    
+
     // Add exploratory animation effect
     setTimeout(() => {
         const exploreEffect = {
@@ -997,7 +971,7 @@ function exploreAdventures(imageSrc, title, description) {
             shapes: ['circle', 'square'],
             scalar: 0.8
         };
-        
+
         try {
             if (window.confetti) window.confetti(exploreEffect);
         } catch (e) {
@@ -1012,10 +986,10 @@ function celebrateWithDubuBubbu(imageSrc, title, description) {
     modalDescription.value = description;
     showingModal.value = true;
     isGalleryView.value = false;
-    
+
     // Play celebration sound
     playSound('https://assets.mixkit.co/sfx/preview/mixkit-winning-chimes-2015.mp3', 0.3);
-    
+
     // Create a celebration effect
     setTimeout(() => {
         const celebrateEffect = {
@@ -1027,7 +1001,7 @@ function celebrateWithDubuBubbu(imageSrc, title, description) {
             gravity: 0.7,
             scalar: 1.2
         };
-        
+
         try {
             if (window.confetti) window.confetti(celebrateEffect);
         } catch (e) {
@@ -1039,7 +1013,7 @@ function celebrateWithDubuBubbu(imageSrc, title, description) {
 function showFullGallery() {
     isGalleryView.value = true;
     showingModal.value = true;
-    
+
     // Play gallery sound
     playSound('https://assets.mixkit.co/sfx/preview/mixkit-software-interface-back-2575.mp3', 0.3);
 }

@@ -1,33 +1,33 @@
 <template>
-  
+
     <div class="birthday-cake-surprise">
         <!-- Background decoration image with parallax effect -->
         <div class="celebration-background"></div>
-        
+
         <!-- Decorative image frame -->
         <div class="decoration-frame top-left"></div>
         <div class="decoration-frame top-right"></div>
         <div class="decoration-frame bottom-left"></div>
         <div class="decoration-frame bottom-right"></div>
-        
+
         <!-- Birthday greeting banner -->
         <div class="birthday-banner">
             <img src="/images/birthday-decoration.jpg" alt="Birthday decorations" class="banner-img" />
-            <div class="banner-text">Happy Birthday Utakarsh!</div>
+            <div class="banner-text">Happy Birthday utakarsh ji!</div>
         </div>
-        
+
         <div class="cake-container">
             <!-- Enhanced cake with image elements -->
             <div class="cake">
                 <!-- Background image for the cake -->
                 <div class="cake-background"></div>
-                
+
                 <div class="cake-top">
                     <!-- Cake topper image -->
                     <div class="cake-topper"></div>
                 </div>
                 <div class="cake-middle">
-                    <div class="cake-name">Utakarsh</div>
+                    <div class="cake-name">utakarsh ji</div>
                 </div>
                 <div class="cake-bottom"></div>
 
@@ -38,7 +38,7 @@
                 <div class="decoration decoration-1"></div>
                 <div class="decoration decoration-2"></div>
                 <div class="decoration decoration-3"></div>
-                
+
                 <!-- Additional decorative elements -->
                 <div class="sprinkles sprinkles-1"></div>
                 <div class="sprinkles sprinkles-2"></div>
@@ -46,13 +46,13 @@
 
                 <div class="cake-plate"></div>
             </div>
-            
+
             <!-- Confetti overlay that appears when candles are blown -->
             <div class="confetti-overlay" :class="{ 'active': candlesBlown }"></div>
         </div>
 
         <div class="text-center mt-8">
-            <h2 class="fancy-title text-4xl mb-4 text-white text-glow">Make a Wish Utakarsh!</h2>
+            <h2 class="fancy-title text-4xl mb-4 text-white text-glow">Make a Wish utakarsh ji!</h2>
             <p class="text-white text-xl mb-6">It's your special day!</p>
             <button v-if="!candlesBlown" class="btn btn-primary glass btn-lg mt-4 btn-animated" @click="blowCandles">
                 <span class="flex items-center gap-2">
@@ -84,20 +84,20 @@ function blowCandles() {
         cake.offsetHeight; // Trigger reflow
         cake.style.animation = 'cake-blow 1s ease-out forwards';
     }
-    
+
     // Enhance decoration frames with animation
     const frames = document.querySelectorAll('.decoration-frame');
     frames.forEach(frame => {
         frame.style.filter = 'saturate(2) brightness(1.5)';
         frame.style.boxShadow = '0 0 20px rgba(255, 255, 255, 0.6)';
-        
+
         // Return to normal after animation
         setTimeout(() => {
             frame.style.filter = 'saturate(1.5) brightness(1.2)';
             frame.style.boxShadow = '0 0 15px rgba(255, 255, 255, 0.3)';
         }, 2000);
     });
-    
+
     // Play blowing sound
     try {
         const blowSound = new Audio('https://assets.mixkit.co/sfx/preview/mixkit-blow-party-horn-1032.mp3');
@@ -110,7 +110,7 @@ function blowCandles() {
     // Mark candles as blown
     setTimeout(() => {
         candlesBlown.value = true;
-        
+
         // Play a celebratory sound
         try {
             const celebrationSound = new Audio('https://assets.mixkit.co/sfx/preview/mixkit-achievement-bell-600.mp3');
@@ -119,7 +119,7 @@ function blowCandles() {
         } catch (e) {
             console.log('Audio play failed', e);
         }
-        
+
         // Trigger confetti
         setTimeout(() => {
             triggerBirthdayConfetti();
@@ -176,7 +176,6 @@ function finishCelebration() {
 </script>
 
 <style scoped>
-
 .birthday-cake-surprise {
     display: flex;
     flex-direction: column;
@@ -209,6 +208,7 @@ function finishCelebration() {
         filter: blur(3px) brightness(1.1);
         transform: scale(1.1);
     }
+
     100% {
         filter: blur(4px) brightness(1.2);
         transform: scale(1.15);
@@ -274,9 +274,12 @@ function finishCelebration() {
 }
 
 @keyframes float-frame {
-    0%, 100% {
+
+    0%,
+    100% {
         transform: translateY(0) rotate(-5deg);
     }
+
     50% {
         transform: translateY(-10px) rotate(5deg);
     }
@@ -353,12 +356,15 @@ function finishCelebration() {
     0% {
         opacity: 0;
     }
+
     20% {
         opacity: 0.9;
     }
+
     80% {
         opacity: 0.7;
     }
+
     100% {
         opacity: 0;
     }
@@ -385,9 +391,12 @@ function finishCelebration() {
 }
 
 @keyframes cake-float {
-    0%, 100% {
+
+    0%,
+    100% {
         transform: translateY(0) rotate(0deg);
     }
+
     50% {
         transform: translateY(-10px) rotate(1deg);
     }
@@ -411,13 +420,11 @@ function finishCelebration() {
     left: 0;
     right: 0;
     height: 20px;
-    background: repeating-linear-gradient(
-        -45deg,
-        rgba(255, 255, 255, 0.1),
-        rgba(255, 255, 255, 0.1) 10px,
-        transparent 10px,
-        transparent 20px
-    );
+    background: repeating-linear-gradient(-45deg,
+            rgba(255, 255, 255, 0.1),
+            rgba(255, 255, 255, 0.1) 10px,
+            transparent 10px,
+            transparent 20px);
 }
 
 .cake-middle {
@@ -440,13 +447,11 @@ function finishCelebration() {
     left: 0;
     right: 0;
     height: 25px;
-    background: repeating-linear-gradient(
-        45deg,
-        rgba(255, 255, 255, 0.1),
-        rgba(255, 255, 255, 0.1) 15px,
-        transparent 15px,
-        transparent 30px
-    );
+    background: repeating-linear-gradient(45deg,
+            rgba(255, 255, 255, 0.1),
+            rgba(255, 255, 255, 0.1) 15px,
+            transparent 15px,
+            transparent 30px);
 }
 
 .cake-top {
@@ -469,14 +474,12 @@ function finishCelebration() {
     left: 0;
     right: 0;
     height: 20px;
-    background: 
-        repeating-linear-gradient(
-            -45deg,
+    background:
+        repeating-linear-gradient(-45deg,
             rgba(255, 255, 255, 0.15),
             rgba(255, 255, 255, 0.15) 8px,
             transparent 8px,
-            transparent 16px
-        ),
+            transparent 16px),
         url('/images/birthday-decoration.jpg') center top;
     background-size: auto, 800%;
     background-blend-mode: overlay;
@@ -500,9 +503,12 @@ function finishCelebration() {
 }
 
 @keyframes topper-sway {
-    0%, 100% {
+
+    0%,
+    100% {
         transform: translateX(-50%) rotate(0deg);
     }
+
     50% {
         transform: translateX(-50%) rotate(5deg);
     }
@@ -679,7 +685,7 @@ function finishCelebration() {
     left: 30px;
     width: 140px;
     height: 30px;
-    background-image: 
+    background-image:
         radial-gradient(circle at 10% 30%, #ff5e5e 0%, #ff5e5e 2px, transparent 2px),
         radial-gradient(circle at 20% 60%, #5ebaff 0%, #5ebaff 2px, transparent 2px),
         radial-gradient(circle at 30% 20%, #ffcc00 0%, #ffcc00 2px, transparent 2px),
@@ -695,7 +701,7 @@ function finishCelebration() {
     right: 30px;
     width: 120px;
     height: 30px;
-    background-image: 
+    background-image:
         radial-gradient(circle at 10% 40%, #ffcc00 0%, #ffcc00 2px, transparent 2px),
         radial-gradient(circle at 25% 20%, #ff5e5e 0%, #ff5e5e 2px, transparent 2px),
         radial-gradient(circle at 35% 50%, #5ebaff 0%, #5ebaff 2px, transparent 2px),
@@ -710,7 +716,7 @@ function finishCelebration() {
     right: 40px;
     width: 100px;
     height: 30px;
-    background-image: 
+    background-image:
         radial-gradient(circle at 15% 30%, #5ebaff 0%, #5ebaff 2px, transparent 2px),
         radial-gradient(circle at 30% 50%, #ffcc00 0%, #ffcc00 2px, transparent 2px),
         radial-gradient(circle at 45% 20%, #ff5e5e 0%, #ff5e5e 2px, transparent 2px),
@@ -720,9 +726,12 @@ function finishCelebration() {
 }
 
 @keyframes decoration-pulse {
-    0%, 100% {
+
+    0%,
+    100% {
         transform: scale(1);
     }
+
     50% {
         transform: scale(1.1);
         box-shadow: 0 3px 7px rgba(0, 0, 0, 0.15);
@@ -730,18 +739,23 @@ function finishCelebration() {
 }
 
 @keyframes flicker {
-    0%, 100% {
+
+    0%,
+    100% {
         transform: scaleY(1) scaleX(1) rotate(0deg);
         filter: brightness(1);
     }
+
     25% {
         transform: scaleY(1.1) scaleX(0.9) rotate(1deg);
         filter: brightness(1.1);
     }
+
     50% {
         transform: scaleY(1.2) scaleX(0.8) rotate(-1deg);
         filter: brightness(1.2);
     }
+
     75% {
         transform: scaleY(1.1) scaleX(0.9) rotate(1deg);
         filter: brightness(1.1);
@@ -749,10 +763,13 @@ function finishCelebration() {
 }
 
 @keyframes glow {
-    0%, 100% {
+
+    0%,
+    100% {
         opacity: 0.8;
         transform: scale(1);
     }
+
     50% {
         opacity: 1;
         transform: scale(1.2);
@@ -765,9 +782,12 @@ function finishCelebration() {
 }
 
 @keyframes text-glow {
-    0%, 100% {
+
+    0%,
+    100% {
         text-shadow: 0 0 10px rgba(255, 255, 255, 0.8);
     }
+
     50% {
         text-shadow: 0 0 20px rgba(255, 255, 255, 1), 0 0 30px rgba(255, 255, 255, 0.5);
     }
@@ -788,12 +808,10 @@ function finishCelebration() {
     left: -100%;
     width: 100%;
     height: 100%;
-    background: linear-gradient(
-        90deg,
-        transparent,
-        rgba(255, 255, 255, 0.2),
-        transparent
-    );
+    background: linear-gradient(90deg,
+            transparent,
+            rgba(255, 255, 255, 0.2),
+            transparent);
     transition: all 0.4s ease;
     z-index: -1;
 }
@@ -814,6 +832,7 @@ function finishCelebration() {
         opacity: 0;
         transform: translateY(20px);
     }
+
     to {
         opacity: 1;
         transform: translateY(0);
@@ -829,15 +848,19 @@ function finishCelebration() {
     0% {
         transform: scale(1) translateY(0);
     }
+
     25% {
         transform: scale(1.02) translateY(-5px);
     }
+
     50% {
         transform: scale(0.98) translateY(2px);
     }
+
     75% {
         transform: scale(1.01) translateY(-2px);
     }
+
     100% {
         transform: scale(1) translateY(0);
     }

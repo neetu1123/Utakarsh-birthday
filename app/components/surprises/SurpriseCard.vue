@@ -13,13 +13,13 @@
                     </div>
                     <div class="card-message" v-if="!isOpen">
                         <span class="fancy-title text-2xl">Click to Open</span>
-                        <span class="text-sm mt-2">A Birthday Surprise for Utakarsh</span>
+                        <span class="text-sm mt-2">A Birthday Surprise for utakarsh ji</span>
                     </div>
                 </div>
             </div>
             <div class="card-inside">
                 <div class="card-content">
-                    <h2 class="fancy-title text-3xl mb-4">Happy Birthday Utakarsh!</h2>
+                    <h2 class="fancy-title text-3xl mb-4">Happy Birthday utakarsh ji!</h2>
                     <p class="mb-3">On this special day, I wanted to take a moment to celebrate you!</p>
                     <p class="mb-3">Your intelligence, kindness, and the way you always make others happy is truly
                         remarkable.</p>
@@ -130,7 +130,7 @@ function triggerSurpriseAnimation() {
 }
 
 .card-inside {
-   
+
     transform: rotateY(180deg);
     box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
     padding: 30px;

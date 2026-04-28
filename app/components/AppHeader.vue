@@ -2,25 +2,31 @@
     <header
         class="fixed top-0 left-0 right-0 z-50 bg-base-100 bg-opacity-90 backdrop-blur-md shadow-lg transition-all duration-500">
         <!-- Decorative elements -->
-        <div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-primary to-transparent opacity-60"></div>
-        
+        <div
+            class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-primary to-transparent opacity-60">
+        </div>
+
         <nav class="navbar container mx-auto py-2">
             <!-- Logo area with enhanced animation -->
             <div class="navbar-start">
-                <a href="#home" class="text-xl font-bold flex items-center gap-2 hover:scale-105 transition-all duration-300 relative group">
+                <a href="#home"
+                    class="text-xl font-bold flex items-center gap-2 hover:scale-105 transition-all duration-300 relative group">
                     <span class="text-2xl relative animate-bounce-slow">
                         🎂
-                        <span class="absolute -top-1 -right-1 w-2 h-2 bg-primary rounded-full opacity-0 group-hover:opacity-100 transition-opacity animate-ping"></span>
+                        <span
+                            class="absolute -top-1 -right-1 w-2 h-2 bg-primary rounded-full opacity-0 group-hover:opacity-100 transition-opacity animate-ping"></span>
                     </span>
-                    <span class="fancy-title text-primary font-cursive">Utakarsh's Birthday</span>
-                    
+                    <span class="fancy-title text-primary font-cursive">utakarsh ji's Birthday</span>
+
                     <!-- Decorative particle effects on hover -->
-                    <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary group-hover:w-full transition-all duration-500"></span>
+                    <span
+                        class="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary group-hover:w-full transition-all duration-500"></span>
                 </a>
-                
+
                 <!-- Mobile menu with enhanced styling -->
                 <div class="dropdown dropdown-hover md:hidden ml-2">
-                    <div tabindex="0" role="button" class="btn btn-ghost btn-circle hover:bg-base-200 hover:rotate-12 transition-all">
+                    <div tabindex="0" role="button"
+                        class="btn btn-ghost btn-circle hover:bg-base-200 hover:rotate-12 transition-all">
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
                             stroke="currentColor">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
@@ -29,40 +35,55 @@
                     </div>
                     <ul tabindex="0" class="dropdown-content menu z-[1] p-3 shadow-lg bg-base-100 rounded-box w-56 
                         border border-base-300 backdrop-blur-md gap-1">
-                        <li><a href="#home" class="hover:text-primary hover:bg-base-200/50 transition-all duration-300 rounded-lg">
-                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1h2a1 1 0 001-1v-7m-6 0a1 1 0 00-1 1v4a1 1 0 01-1 1H6a1 1 0 01-1-1v-4a1 1 0 00-1-1H3" />
-                            </svg>
-                            Home
-                        </a></li>
-                        <li><a href="#about" class="hover:text-primary hover:bg-base-200/50 transition-all duration-300 rounded-lg">
-                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
-                            </svg>
-                            About Utakarsh
-                        </a></li>
-                        <li><a href="#wishes" class="hover:text-primary hover:bg-base-200/50 transition-all duration-300 rounded-lg">
-                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
-                            </svg>
-                            Birthday Wishes
-                        </a></li>
-                        <li><a href="#gallery" class="hover:text-primary hover:bg-base-200/50 transition-all duration-300 rounded-lg">
-                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
-                            </svg>
-                            Gallery
-                        </a></li>
-                        <li><a href="#gift" class="hover:text-primary hover:bg-base-200/50 transition-all duration-300 rounded-lg">
-                            <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v13m0-13V6a2 2 0 112 2h-2zm0 0V5.5A2.5 2.5 0 109.5 8H12zm-7 4h14M5 12a2 2 0 110-4h14a2 2 0 110 4M5 12v7a2 2 0 002 2h10a2 2 0 002-2v-7" />
-                            </svg>
-                            Special Gift
-                        </a></li>
+                        <li><a href="#home"
+                                class="hover:text-primary hover:bg-base-200/50 transition-all duration-300 rounded-lg">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                                    stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M3 12l2-2m0 0l7-7 7 7M5 10v10a1 1 0 001 1h3m10-11l2 2m-2-2v10a1 1 0 01-1 1h-3m-6 0a1 1 0 001-1v-4a1 1 0 011-1h2a1 1 0 011 1v4a1 1 0 001 1h2a1 1 0 001-1v-7m-6 0a1 1 0 00-1 1v4a1 1 0 01-1 1H6a1 1 0 01-1-1v-4a1 1 0 00-1-1H3" />
+                                </svg>
+                                Home
+                            </a></li>
+                        <li><a href="#about"
+                                class="hover:text-primary hover:bg-base-200/50 transition-all duration-300 rounded-lg">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                                    stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
+                                </svg>
+                                About utakarsh ji
+                            </a></li>
+                        <li><a href="#wishes"
+                                class="hover:text-primary hover:bg-base-200/50 transition-all duration-300 rounded-lg">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                                    stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
+                                </svg>
+                                Birthday Wishes
+                            </a></li>
+                        <li><a href="#gallery"
+                                class="hover:text-primary hover:bg-base-200/50 transition-all duration-300 rounded-lg">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                                    stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M4 16l4.586-4.586a2 2 0 012.828 0L16 16m-2-2l1.586-1.586a2 2 0 012.828 0L20 14m-6-6h.01M6 20h12a2 2 0 002-2V6a2 2 0 00-2-2H6a2 2 0 00-2 2v12a2 2 0 002 2z" />
+                                </svg>
+                                Gallery
+                            </a></li>
+                        <li><a href="#gift"
+                                class="hover:text-primary hover:bg-base-200/50 transition-all duration-300 rounded-lg">
+                                <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24"
+                                    stroke="currentColor">
+                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
+                                        d="M12 8v13m0-13V6a2 2 0 112 2h-2zm0 0V5.5A2.5 2.5 0 109.5 8H12zm-7 4h14M5 12a2 2 0 110-4h14a2 2 0 110 4M5 12v7a2 2 0 002 2h10a2 2 0 002-2v-7" />
+                                </svg>
+                                Special Gift
+                            </a></li>
                     </ul>
                 </div>
             </div>
-            
+
             <!-- Desktop navigation with interactive effects -->
             <div class="navbar-center hidden md:flex">
                 <ul class="menu menu-horizontal px-1 text-base space-x-1">
@@ -77,7 +98,7 @@
                     <li>
                         <a href="#about" class="hover:text-primary hover:bg-base-200/50 transition-all duration-300 rounded-lg
                             relative overflow-hidden group">
-                            <span class="relative z-10">About Utakarsh</span>
+                            <span class="relative z-10">About utakarsh ji</span>
                             <span class="absolute bottom-0 left-0 w-full h-0.5 bg-primary scale-x-0 group-hover:scale-x-100 
                                 transition-transform origin-left duration-300"></span>
                         </a>
@@ -108,11 +129,12 @@
                     </li>
                 </ul>
             </div>
-            
+
             <!-- Theme buttons and celebration controls with enhanced styling -->
             <div class="navbar-end">
                 <div class="flex items-center gap-3">
-                    <div class="theme-selector p-1 bg-base-200/50 rounded-full flex items-center gap-2 border border-base-300 shadow-inner">
+                    <div
+                        class="theme-selector p-1 bg-base-200/50 rounded-full flex items-center gap-2 border border-base-300 shadow-inner">
                         <button @click="changeTheme('natureTheme')" class="theme-icon nature-theme-icon"
                             :class="{ 'active': currentTheme === 'natureTheme' }" title="Nature Theme">
                             <span v-if="currentTheme === 'natureTheme'" class="theme-selected-indicator"></span>
@@ -130,21 +152,25 @@
                             <span v-if="currentTheme === 'celebrationTheme'" class="theme-selected-indicator"></span>
                         </button>
                     </div>
-                    
-                    <button id="confettiBtn" class="btn btn-primary btn-sm confetti-btn shadow-lg hover:shadow-xl" @click="triggerConfetti">
+
+                    <button id="confettiBtn" class="btn btn-primary btn-sm confetti-btn shadow-lg hover:shadow-xl"
+                        @click="triggerConfetti">
                         <span class="flex items-center gap-1 relative">
-                            <span class="animate-bounce-slow">🎉</span> 
+                            <span class="animate-bounce-slow">🎉</span>
                             <span>Celebrate</span>
                             <!-- Particles for the button -->
-                            <span class="absolute -top-1 -right-1 w-2 h-2 bg-white rounded-full animate-ping opacity-75"></span>
+                            <span
+                                class="absolute -top-1 -right-1 w-2 h-2 bg-white rounded-full animate-ping opacity-75"></span>
                         </span>
                     </button>
                 </div>
             </div>
         </nav>
-        
+
         <!-- Bottom border animation -->
-        <div class="absolute bottom-0 left-0 w-full h-0.5 bg-gradient-to-r from-transparent via-primary to-transparent opacity-60"></div>
+        <div
+            class="absolute bottom-0 left-0 w-full h-0.5 bg-gradient-to-r from-transparent via-primary to-transparent opacity-60">
+        </div>
     </header>
 </template>
 
@@ -183,10 +209,10 @@ const themeProperties = {
 function changeTheme(theme) {
     // Don't allow rapid theme changes during transition
     if (isThemeTransitioning.value) return;
-    
+
     // Don't change if it's the same theme
     if (currentTheme.value === theme) return;
-    
+
     isThemeTransitioning.value = true;
     currentTheme.value = theme;
 
@@ -221,7 +247,7 @@ function changeTheme(theme) {
     if (themeProperties[theme]) {
         document.body.classList.add(themeProperties[theme].bodyClass);
     }
-    
+
     // Play theme change sound
     playThemeSound(theme);
 }
@@ -229,7 +255,7 @@ function changeTheme(theme) {
 // Play a subtle sound when changing themes
 function playThemeSound(theme) {
     if (!themeProperties[theme]) return;
-    
+
     try {
         const audio = new Audio(themeProperties[theme].soundUrl);
         audio.volume = 0.2; // Keep it subtle
@@ -242,16 +268,16 @@ function playThemeSound(theme) {
 // Visual feedback when changing themes
 function showThemeChangeEffect(theme) {
     if (!window.confetti) return;
-    
+
     // Small burst of theme-colored confetti from the button
     const themeButtons = document.querySelectorAll('.theme-icon');
     const activeButton = document.querySelector(`.${themeProperties[theme]?.bodyClass}-icon`);
-    
+
     if (activeButton) {
         const rect = activeButton.getBoundingClientRect();
         const x = (rect.left + rect.width / 2) / window.innerWidth;
         const y = (rect.top + rect.height / 2) / window.innerHeight;
-        
+
         window.confetti({
             particleCount: 30,
             startVelocity: 20,
@@ -267,14 +293,14 @@ function showThemeChangeEffect(theme) {
 // Enhanced confetti effect with theme-specific variations
 function triggerConfetti() {
     if (!window.confetti) return;
-    
+
     // Get the button for animation effect
     const button = document.querySelector('.confetti-btn');
     if (button) {
         button.classList.add('animate-bounce');
         setTimeout(() => button.classList.remove('animate-bounce'), 1000);
     }
-    
+
     const count = 300;
     const defaults = {
         origin: { y: 0.7 },
@@ -305,14 +331,14 @@ function triggerConfetti() {
         scalar: 1.2,
         ticks: 200
     });
-    
+
     // Second burst - wide spread
     fire(0.2, {
         spread: 60,
         shapes: ['circle', 'square'],
         ticks: 180
     });
-    
+
     // Third burst - stars with high gravity
     fire(0.35, {
         spread: 100,
@@ -322,7 +348,7 @@ function triggerConfetti() {
         gravity: 1.2,
         ticks: 150
     });
-    
+
     // Fourth burst - slower moving particles
     fire(0.1, {
         spread: 120,
@@ -332,7 +358,7 @@ function triggerConfetti() {
         shapes: ['circle', 'square'],
         ticks: 120
     });
-    
+
     // Fifth burst - from sides
     setTimeout(() => {
         window.confetti({
@@ -342,7 +368,7 @@ function triggerConfetti() {
             origin: { x: 0, y: 0.8 },
             colors: themeProperties[currentTheme.value]?.colors
         });
-        
+
         window.confetti({
             particleCount: 80,
             angle: 120,
@@ -376,9 +402,9 @@ function triggerConfetti() {
 function handleScroll() {
     const header = document.querySelector('header');
     const navbar = document.querySelector('.navbar');
-    
+
     if (!header || !navbar) return;
-    
+
     if (window.scrollY > 50) {
         navbar.classList.add('scrolled');
         header.style.backdropFilter = 'blur(12px)';
@@ -397,7 +423,7 @@ onMounted(() => {
         script.onload = () => {
             confettiReady.value = true;
             console.log('Confetti script loaded');
-            
+
             // Show a small welcome confetti when page loads
             setTimeout(() => {
                 if (window.confetti) {
@@ -416,7 +442,7 @@ onMounted(() => {
     } else {
         confettiReady.value = true;
     }
-    
+
     // Check for saved theme
     const savedTheme = localStorage.getItem('preferredTheme');
     if (savedTheme && savedTheme !== currentTheme.value) {
@@ -432,18 +458,18 @@ onMounted(() => {
             document.body.classList.add(themeProperties[savedTheme].bodyClass);
         }
     }
-    
+
     // Add scroll listener for enhanced header styling
     window.addEventListener('scroll', handleScroll);
     handleScroll(); // Call once to set initial state
-    
+
     // Add hover effects for menu items
     const menuItems = document.querySelectorAll('.menu li a');
     menuItems.forEach((item, index) => {
         item.addEventListener('mouseenter', () => {
             item.style.transform = 'translateY(-2px)';
         });
-        
+
         item.addEventListener('mouseleave', () => {
             item.style.transform = 'translateY(0)';
         });
@@ -484,9 +510,12 @@ onUnmounted(() => {
 }
 
 @keyframes theme-pulse {
-    0%, 100% {
+
+    0%,
+    100% {
         box-shadow: 0 0 12px rgba(255, 255, 255, 0.6);
     }
+
     50% {
         box-shadow: 0 0 20px rgba(255, 255, 255, 0.9);
     }
@@ -497,7 +526,8 @@ onUnmounted(() => {
     background: linear-gradient(135deg, #2ecc71, #27ae60);
 }
 
-.nature-theme-icon:hover, .nature-theme-icon.active {
+.nature-theme-icon:hover,
+.nature-theme-icon.active {
     background: linear-gradient(135deg, #2ecc71, #27ae60, #1abc9c, #27ae60);
     background-size: 300% 300%;
     animation: gradient-shift 3s ease infinite;
@@ -507,7 +537,8 @@ onUnmounted(() => {
     background: linear-gradient(135deg, #e84393, #fd79a8);
 }
 
-.romantic-theme-icon:hover, .romantic-theme-icon.active {
+.romantic-theme-icon:hover,
+.romantic-theme-icon.active {
     background: linear-gradient(135deg, #e84393, #fd79a8, #ff9ff3, #e84393);
     background-size: 300% 300%;
     animation: gradient-shift 3s ease infinite;
@@ -517,7 +548,8 @@ onUnmounted(() => {
     background: linear-gradient(135deg, #3498db, #2980b9);
 }
 
-.memory-theme-icon:hover, .memory-theme-icon.active {
+.memory-theme-icon:hover,
+.memory-theme-icon.active {
     background: linear-gradient(135deg, #3498db, #2980b9, #74b9ff, #3498db);
     background-size: 300% 300%;
     animation: gradient-shift 3s ease infinite;
@@ -527,7 +559,8 @@ onUnmounted(() => {
     background: linear-gradient(135deg, #f39c12, #f1c40f);
 }
 
-.celebration-theme-icon:hover, .celebration-theme-icon.active {
+.celebration-theme-icon:hover,
+.celebration-theme-icon.active {
     background: linear-gradient(135deg, #f39c12, #f1c40f, #ffbe76, #f39c12);
     background-size: 300% 300%;
     animation: gradient-shift 3s ease infinite;
@@ -537,9 +570,11 @@ onUnmounted(() => {
     0% {
         background-position: 0% 50%;
     }
+
     50% {
         background-position: 100% 50%;
     }
+
     100% {
         background-position: 0% 50%;
     }
@@ -609,6 +644,7 @@ onUnmounted(() => {
     0% {
         transform: translateY(-10px);
     }
+
     100% {
         transform: translateY(60px);
         opacity: 0;
@@ -617,12 +653,10 @@ onUnmounted(() => {
 
 /* Fancy title animation */
 .fancy-title {
-    background: linear-gradient(
-        135deg, 
-        var(--primary) 0%, 
-        color-mix(in srgb, var(--primary) 70%, white) 50%, 
-        var(--primary) 100%
-    );
+    background: linear-gradient(135deg,
+            var(--primary) 0%,
+            color-mix(in srgb, var(--primary) 70%, white) 50%,
+            var(--primary) 100%);
     background-size: 200% auto;
     background-clip: text;
     -webkit-background-clip: text;
@@ -650,20 +684,22 @@ onUnmounted(() => {
     left: 0;
     right: 0;
     height: 2px;
-    background: linear-gradient(90deg, 
-        transparent, 
-        var(--primary), 
-        transparent
-    );
+    background: linear-gradient(90deg,
+            transparent,
+            var(--primary),
+            transparent);
     animation: navbar-glow 8s ease-in-out infinite;
     opacity: 0.6;
     z-index: 1;
 }
 
 @keyframes navbar-glow {
-    0%, 100% {
+
+    0%,
+    100% {
         transform: translateX(-100%);
     }
+
     50% {
         transform: translateX(100%);
     }
@@ -677,7 +713,7 @@ header::before {
     left: 0;
     right: 0;
     height: 100%;
-    background: 
+    background:
         radial-gradient(circle at 20% 50%, rgba(255, 255, 255, 0.03) 0%, transparent 50%),
         radial-gradient(circle at 80% 30%, rgba(255, 255, 255, 0.03) 0%, transparent 50%);
     z-index: -1;
@@ -688,6 +724,7 @@ header::before {
     0% {
         background-position: 0% 0%;
     }
+
     100% {
         background-position: 100% 100%;
     }
@@ -717,10 +754,13 @@ header::before {
 }
 
 @keyframes pulse {
-    0%, 100% {
+
+    0%,
+    100% {
         transform: translate(-50%, -50%) scale(1);
         opacity: 1;
     }
+
     50% {
         transform: translate(-50%, -50%) scale(1.5);
         opacity: 0.6;
@@ -738,7 +778,7 @@ header::before {
         width: 20px;
         height: 20px;
     }
-    
+
     .theme-selector {
         gap: 1px;
     }
