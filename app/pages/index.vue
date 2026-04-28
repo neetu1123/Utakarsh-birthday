@@ -279,7 +279,7 @@
                                 </svg>
                             </div>
                             <h2 class="card-title font-cursive text-2xl mb-3">A love Like You</h2>
-                            <p class="text-lg">"जन्मदिन मुबारक हो रोहन! आप जैसा दोस्त पाकर मैं धन्य हूँ। आपकी मित्रता
+                            <p class="text-lg">"जन्मदिन मुबारक हो utakarsh! आप जैसा दोस्त पाकर मैं धन्य हूँ। आपकी मित्रता
                                 मेरे जीवन का
                                 सबसे अनमोल उपहार है।"</p>
                             <div class="mt-4">
@@ -642,7 +642,7 @@
                                     <div
                                         class="card bg-base-200/50 backdrop-blur-sm shadow-lg text-center p-6 border border-white/10">
                                         <p class="italic text-xl leading-relaxed">"दोस्ती का ये रिश्ता भी अजीब है
-                                            रोहन,<br>
+                                            utakarsh,<br>
                                             ना कोई शर्त है, ना कोई बंधन।<br>
                                             बस यूँ ही साथ चलते हैं हम,<br>
                                             खुशियों में हँसते, गम में रोते।<br>
