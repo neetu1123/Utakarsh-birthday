@@ -23,7 +23,7 @@
     </div>
 
 
-    <!-- About Rohan Section -->
+    <!-- About Utakarsh Section -->
     <section id="about" class="py-20 px-4 scroll-reveal relative">
         <!-- Background decorative elements -->
         <div class="absolute inset-0 overflow-hidden opacity-10 pointer-events-none">
@@ -48,7 +48,7 @@
             <div class="text-center mb-16 animate-fade-in">
                 <h2 class="text-5xl font-bold text-center font-cursive">
                     <span class="inline-block animate-bounce-slow">About</span>
-                    <span class="inline-block ml-2">Rohan Chaurasia</span>
+                    <span class="inline-block ml-2">Utakarsh</span>
                 </h2>
                 <div class="w-24 h-1 bg-primary mx-auto mt-4 rounded"></div>
             </div>
@@ -66,12 +66,12 @@
                         </h3>
                         <div class="space-y-5 animate-slide-up">
                             <div class="glass-card p-4 rounded-lg">
-                                <p class="italic text-lg">"A friend who is always there when needed, Rohan's presence
+                                <p class="italic text-lg">"A love who is always there when needed, Utakarsh's presence
                                     brings joy and
                                     peace to everyone around him."</p>
                             </div>
 
-                            <p class="text-lg">Rohan is not just a friend; he's a blessing in my life. He's known for:
+                            <p class="text-lg">Utakarsh is not just a love; he's a blessing in my life. He's known for:
                             </p>
 
                             <ul class="space-y-4">
@@ -132,8 +132,8 @@
                                         <img src="/images.png" alt="">
                                     </div>
                                 </div>
-                                <h3 class="text-xl font-bold mt-4 font-cursive">Rohan Chaurasia</h3>
-                                <p class="opacity-80">Best Friend & Well-Wisher</p>
+                                <h3 class="text-xl font-bold mt-4 font-cursive">Utakarsh</h3>
+                                <p class="opacity-80">Best love & Well-Wisher</p>
 
                                 <div class="rating rating-lg mt-4 animate-sparkle">
                                     <input type="radio" name="rating-8" class="mask mask-star-2 bg-primary" checked />
@@ -145,7 +145,7 @@
 
                                 <div class="stats shadow mt-4 bg-base-300 stats-vertical lg:stats-horizontal">
                                     <div class="stat">
-                                        <div class="stat-title">Friend Rating</div>
+                                        <div class="stat-title">love Rating</div>
                                         <div class="stat-value text-primary">10/10</div>
                                         <div class="stat-desc">Simply the best!</div>
                                     </div>
@@ -162,7 +162,7 @@
                                         <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                             d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z" />
                                     </svg>
-                                    Best Friend Forever
+                                    Best love Forever
                                 </div>
                             </div>
                         </div>
@@ -221,10 +221,10 @@
                             <h2 class="card-title font-cursive text-2xl mb-3">A Heartfelt Wish</h2>
                             <p class="text-lg">"On this special day, I wish you joy that never fades, dreams that always
                                 come true,
-                                and friendship that lasts a lifetime. Happy Birthday, Rohan!"</p>
+                                and loveship that lasts a lifetime. Happy Birthday, Utakarsh!"</p>
                             <div class="mt-4">
                                 <div class="badge badge-primary">Heartfelt</div>
-                                <div class="badge badge-secondary ml-2">Friendship</div>
+                                <div class="badge badge-secondary ml-2">loveship</div>
                             </div>
                         </div>
                     </div>
@@ -278,13 +278,13 @@
                                         d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" />
                                 </svg>
                             </div>
-                            <h2 class="card-title font-cursive text-2xl mb-3">A Friend Like You</h2>
+                            <h2 class="card-title font-cursive text-2xl mb-3">A love Like You</h2>
                             <p class="text-lg">"जन्मदिन मुबारक हो रोहन! आप जैसा दोस्त पाकर मैं धन्य हूँ। आपकी मित्रता
                                 मेरे जीवन का
                                 सबसे अनमोल उपहार है।"</p>
                             <div class="mt-4">
                                 <div class="badge badge-primary">Hindi</div>
-                                <div class="badge badge-secondary ml-2">Friendship</div>
+                                <div class="badge badge-secondary ml-2">loveship</div>
                             </div>
                         </div>
                     </div>
@@ -308,7 +308,7 @@
                                 </svg>
                             </div>
                             <h2 class="card-title font-cursive text-2xl mb-3">To Many More Years</h2>
-                            <p class="text-lg">"With each passing year, our friendship grows stronger. May this new year
+                            <p class="text-lg">"With each passing year, our loveship grows stronger. May this new year
                                 of your
                                 life be filled with laughter, success, and all the things your heart desires. Happy
                                 Birthday!"</p>
@@ -386,10 +386,10 @@
                         <div
                             class="transform translate-y-10 group-hover:translate-y-0 transition-transform duration-500">
                             <h2 class="card-title text-2xl font-cursive">Dubu Bubbu</h2>
-                            <p class="text-lg">Rohan's favorite cute character!</p>
+                            <p class="text-lg">Utakarsh's favorite cute character!</p>
                             <div class="card-actions justify-start mt-3">
                                 <button
-                                    @click="viewImageDetails('/images.png', 'Dubu Bubbu', 'Rohan\'s favorite cute character!')"
+                                    @click="viewImageDetails('/images.png', 'Dubu Bubbu', 'Utakarsh\'s favorite cute character!')"
                                     class="btn btn-primary btn-sm opacity-0 group-hover:opacity-100 transition-opacity duration-500">
                                     <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-1" fill="none"
                                         viewBox="0 0 24 24" stroke="currentColor">
@@ -448,10 +448,10 @@
                         <div
                             class="transform translate-y-10 group-hover:translate-y-0 transition-transform duration-500">
                             <h2 class="card-title text-2xl font-cursive">Celebrations</h2>
-                            <p class="text-lg">Dubu Bubbu celebrates with Rohan!</p>
+                            <p class="text-lg">Dubu Bubbu celebrates with Utakarsh!</p>
                             <div class="card-actions justify-start mt-3">
                                 <button
-                                    @click="celebrateWithDubuBubbu('/images (2).jpeg', 'Celebrations', 'Dubu Bubbu celebrates with Rohan!')"
+                                    @click="celebrateWithDubuBubbu('/images (2).jpeg', 'Celebrations', 'Dubu Bubbu celebrates with Utakarsh!')"
                                     class="btn btn-accent btn-sm opacity-0 group-hover:opacity-100 transition-opacity duration-500">
                                     <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-1" fill="none"
                                         viewBox="0 0 24 24" stroke="currentColor">
@@ -481,7 +481,7 @@
                         <div
                             class="transform translate-y-10 group-hover:translate-y-0 transition-transform duration-500">
                             <h2 class="card-title text-3xl font-cursive">Dubu Bubbu Special</h2>
-                            <p class="text-xl">Rohan's adorable character friend is always there for celebrations!</p>
+                            <p class="text-xl">Utakarsh's adorable character love is always there for celebrations!</p>
                             <div class="card-actions justify-start mt-3">
                                 <button
                                     @click="showFullGallery"
@@ -589,7 +589,7 @@
                     <div class="card-body items-center text-center">
                         <h2 class="card-title font-cursive text-3xl mb-4">Your Digital Time Capsule</h2>
                         <p class="mb-6 text-lg">This website is my gift to you - a digital time capsule of our
-                            friendship, your
+                            loveship, your
                             amazing qualities, and my heartfelt wishes for you.</p>
 
                         <div
@@ -606,8 +606,8 @@
                             </div>
                             <div class="collapse-content bg-base-100/10 text-white/90 rounded-b-box">
                                 <div class="py-2 animate-fade-in">
-                                    <p class="font-cursive text-xl">Dear Rohan,</p>
-                                    <p class="my-3 text-lg">Some friendships are so special that words fall short in
+                                    <p class="font-cursive text-xl">Dear Utakarsh,</p>
+                                    <p class="my-3 text-lg">Some loveships are so special that words fall short in
                                         describing them.
                                         You've been a constant support, a voice of reason, and a source of joy in my
                                         life. Your
@@ -616,10 +616,10 @@
                                     <p class="my-3 text-lg">Today, as you add another chapter to your life's story, I
                                         wish that all your
                                         dreams come true and that you continue to spread happiness wherever you go.</p>
-                                    <p class="mt-3 text-xl font-cursive">Happy Birthday to the most wonderful friend!
+                                    <p class="mt-3 text-xl font-cursive">Happy Birthday to the most wonderful love!
                                     </p>
                                     <div class="flex justify-center mt-4">
-                                        <div class="badge badge-primary p-3">Forever Friends</div>
+                                        <div class="badge badge-primary p-3">Forever loves</div>
                                     </div>
                                 </div>
                             </div>
@@ -694,7 +694,7 @@
                                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                                     d="M5 13l4 4L19 7" />
                                             </svg>
-                                            Our friendship continues to grow stronger with each passing day
+                                            Our loveship continues to grow stronger with each passing day
                                         </li>
                                         <li class="flex items-center">
                                             <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5 mr-2 text-primary"
@@ -930,7 +930,7 @@ function checkScrollReveal() {
 function addNewWish() {
     // In a real app, this would open a form to add a new wish
     // For this demo, we'll just show an alert
-    alert('In a complete app, this would open a form to add your personal wish for Rohan!');
+    alert('In a complete app, this would open a form to add your personal wish for Utakarsh!');
 }
 
 // Gallery interaction functions
@@ -940,10 +940,10 @@ const modalTitle = ref('');
 const modalDescription = ref('');
 const isGalleryView = ref(false);
 const galleryImages = ref([
-    { src: '/images.png', title: 'Dubu Bubbu', description: 'Rohan\'s favorite cute character!' },
+    { src: '/images.png', title: 'Dubu Bubbu', description: 'Utakarsh\'s favorite cute character!' },
     { src: '/images (1).jpeg', title: 'Adventures', description: 'Dubu Bubbu\'s exciting journey!' },
-    { src: '/images (2).jpeg', title: 'Celebrations', description: 'Dubu Bubbu celebrates with Rohan!' },
-    { src: '/images.jpeg', title: 'Dubu Bubbu Special', description: 'Rohan\'s adorable character friend is always there for celebrations!' }
+    { src: '/images (2).jpeg', title: 'Celebrations', description: 'Dubu Bubbu celebrates with Utakarsh!' },
+    { src: '/images.jpeg', title: 'Dubu Bubbu Special', description: 'Utakarsh\'s adorable character love is always there for celebrations!' }
 ]);
 
 function viewImageDetails(imageSrc, title, description) {

@@ -13,7 +13,7 @@
         <!-- Birthday greeting banner -->
         <div class="birthday-banner">
             <img src="/images/birthday-decoration.jpg" alt="Birthday decorations" class="banner-img" />
-            <div class="banner-text">Happy Birthday Rohan!</div>
+            <div class="banner-text">Happy Birthday Utakarsh!</div>
         </div>
         
         <div class="cake-container">
@@ -27,7 +27,7 @@
                     <div class="cake-topper"></div>
                 </div>
                 <div class="cake-middle">
-                    <div class="cake-name">Rohan</div>
+                    <div class="cake-name">Utakarsh</div>
                 </div>
                 <div class="cake-bottom"></div>
 
@@ -52,7 +52,7 @@
         </div>
 
         <div class="text-center mt-8">
-            <h2 class="fancy-title text-4xl mb-4 text-white text-glow">Make a Wish Rohan!</h2>
+            <h2 class="fancy-title text-4xl mb-4 text-white text-glow">Make a Wish Utakarsh!</h2>
             <p class="text-white text-xl mb-6">It's your special day!</p>
             <button v-if="!candlesBlown" class="btn btn-primary glass btn-lg mt-4 btn-animated" @click="blowCandles">
                 <span class="flex items-center gap-2">

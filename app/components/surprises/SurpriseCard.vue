@@ -13,23 +13,23 @@
                     </div>
                     <div class="card-message" v-if="!isOpen">
                         <span class="fancy-title text-2xl">Click to Open</span>
-                        <span class="text-sm mt-2">A Birthday Surprise for Rohan</span>
+                        <span class="text-sm mt-2">A Birthday Surprise for Utakarsh</span>
                     </div>
                 </div>
             </div>
             <div class="card-inside">
                 <div class="card-content">
-                    <h2 class="fancy-title text-3xl mb-4">Happy Birthday Rohan!</h2>
+                    <h2 class="fancy-title text-3xl mb-4">Happy Birthday Utakarsh!</h2>
                     <p class="mb-3">On this special day, I wanted to take a moment to celebrate you!</p>
                     <p class="mb-3">Your intelligence, kindness, and the way you always make others happy is truly
                         remarkable.</p>
-                    <p class="mb-3">Thank you for being such an amazing friend. You make this world better just by being
+                    <p class="mb-3">Thank you for being such an amazing love. You make this world better just by being
                         in it.</p>
                     <p class="mb-5">Wishing you a wonderful year ahead filled with joy, success, and everything you
                         desire!</p>
                     <div class="text-right">
                         <p>With love,</p>
-                        <p class="fancy-title text-xl">Your Best Friend</p>
+                        <p class="fancy-title text-xl">Your Best love</p>
                     </div>
 
                     <div class="falling-elements">

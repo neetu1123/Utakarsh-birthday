@@ -5,7 +5,7 @@
             <div class="container mx-auto text-center">
                 <h1 class="text-6xl md:text-7xl font-bold mb-6 font-cursive animate-fade-in">
                     <span class="text-primary">Happy Birthday</span>
-                    <span class="block mt-2">Rohan!</span>
+                    <span class="block mt-2">Utakarsh!</span>
                 </h1>
                 <p class="text-xl md:text-2xl mb-8 max-w-2xl mx-auto animate-slide-up">
                     Celebrating the amazing person you are and all the joy you bring to our lives!
@@ -42,7 +42,7 @@
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2"
                                 d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
                         </svg>
-                        About Rohan
+                        About Utakarsh
                     </a>
                     <a href="#wishes" class="btn btn-outline animate-bounce-slow" style="animation-delay: 0.2s">
                         <svg xmlns="http://www.w3.org/2000/svg" class="h-6 w-6 mr-2" fill="none" viewBox="0 0 24 24"

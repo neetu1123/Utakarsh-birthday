@@ -15,11 +15,11 @@
                     <div class="front pocket"></div>
                     <div class="letter" @click="openLetter">
                         <div class="words" v-if="letterOpen">
-                            <h2 class="fancy-title text-4xl mb-4 text-glow">Happy Birthday Rohan!</h2>
+                            <h2 class="fancy-title text-4xl mb-4 text-glow">Happy Birthday Utakarsh!</h2>
                             <p class="my-2">Today is your special day!</p>
                             <p class="my-2">May all your wishes come true and this year bring you nothing but joy and
                                 happiness.</p>
-                            <p class="my-4">With love, from your best friend</p>
+                            <p class="my-4">With love, from your best love</p>
                             <button class="btn btn-primary glass mt-4 btn-animated" @click.stop="surpriseReveal">
                                 Open Your Surprise!
                             </button>

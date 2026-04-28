@@ -12,7 +12,7 @@
                         🎂
                         <span class="absolute -top-1 -right-1 w-2 h-2 bg-primary rounded-full opacity-0 group-hover:opacity-100 transition-opacity animate-ping"></span>
                     </span>
-                    <span class="fancy-title text-primary font-cursive">Rohan's Birthday</span>
+                    <span class="fancy-title text-primary font-cursive">Utakarsh's Birthday</span>
                     
                     <!-- Decorative particle effects on hover -->
                     <span class="absolute -bottom-1 left-0 w-0 h-0.5 bg-primary group-hover:w-full transition-all duration-500"></span>
@@ -39,7 +39,7 @@
                             <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z" />
                             </svg>
-                            About Rohan
+                            About Utakarsh
                         </a></li>
                         <li><a href="#wishes" class="hover:text-primary hover:bg-base-200/50 transition-all duration-300 rounded-lg">
                             <svg xmlns="http://www.w3.org/2000/svg" class="h-5 w-5" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -77,7 +77,7 @@
                     <li>
                         <a href="#about" class="hover:text-primary hover:bg-base-200/50 transition-all duration-300 rounded-lg
                             relative overflow-hidden group">
-                            <span class="relative z-10">About Rohan</span>
+                            <span class="relative z-10">About Utakarsh</span>
                             <span class="absolute bottom-0 left-0 w-full h-0.5 bg-primary scale-x-0 group-hover:scale-x-100 
                                 transition-transform origin-left duration-300"></span>
                         </a>

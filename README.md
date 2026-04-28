@@ -1,6 +1,6 @@
-# Birthday Website for Rohan Chaurasia
+# Birthday Website for Utakarsh
 
-A special birthday website created with love using Nuxt.js and DaisyUI to celebrate Rohan Chaurasia's birthday. This site features multiple themes (Nature and Romantic), animations, and personalized content.
+A special birthday website created with love using Nuxt.js and DaisyUI to celebrate Utakarsh birthday. This site features multiple themes (Nature and Romantic), animations, and personalized content.
 
 ## Features
 

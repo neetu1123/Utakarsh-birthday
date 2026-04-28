@@ -44,7 +44,7 @@
                 <span class="footer-title opacity-90 mb-5 fancy-title text-2xl">Quick Links</span>
                 <div class="flex flex-col gap-2">
                     <a href="#home" class="footer-link">Home</a>
-                    <a href="#about" class="footer-link">About Rohan</a>
+                    <a href="#about" class="footer-link">About Utakarsh</a>
                     <a href="#wishes" class="footer-link">Birthday Wishes</a>
                     <a href="#gallery" class="footer-link">Gallery</a>
                     <a href="#gift" class="footer-link">Special Gift</a>
@@ -69,7 +69,7 @@
                         <div class="flex items-center justify-center gap-2 mt-2">
                             <span>Made with</span>
                             <span class="heartbeat text-xl">❤️</span>
-                            <span>for Rohan</span>
+                            <span>for Utakarsh</span>
                         </div>
                     </div>
                 </div>
@@ -77,7 +77,7 @@
         </div>
 
         <div class="absolute bottom-2 w-full text-center text-xs opacity-50">
-            <p>© 2025 • A special gift for Rohan's Birthday</p>
+            <p>© 2025 • A special gift for Utakarsh's Birthday</p>
         </div>
     </footer>
 </template>
